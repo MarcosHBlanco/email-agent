@@ -13,7 +13,6 @@ from contextlib import asynccontextmanager
 from typing import Literal
 from zoneinfo import ZoneInfo
 
-from cffi import verifier
 from fastapi.responses import JSONResponse, RedirectResponse
 from google_auth_oauthlib.flow import Flow
 from googleapiclient.discovery import build
