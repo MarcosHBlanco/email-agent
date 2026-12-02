@@ -7,7 +7,7 @@ DEFAULT_HOURS_BACK = 24
 MAX_EMAILS_PER_RUN = 100
 
 # Claude model used for categorization
-CATEGORIZATION_MODEL = "claude-sonnet-4-5"
+CATEGORIZATION_MODEL = "claude-sonnet-5-5"
 
 # Max tokens for a single categorization response (JSON is small)
 CATEGORIZATION_MAX_TOKENS = 512
